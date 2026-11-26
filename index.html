@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saripah Portfolio</title>
+  <meta name="description" content="Portfolio of Saripah, Informatics Engineering graduate: mobile apps, web projects, and writing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <header class="header">
+    <nav class="nav wrap" aria-label="Main">
+      <a class="brand" href="#home">Saripah</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul class="menu" id="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <canvas class="hexfield" aria-hidden="true"></canvas>
+      <div class="wrap split">
+        <div>
+          <h1>Portofolio</h1>
+          <p class="nameplate"><span>Saripah</span></p>
+          <p class="role">Informatics Engineering</p>
+          <p class="typed" aria-hidden="true"><span data-words="Mobile App Projects|Web Projects|Machine Learning on Android|Novel &amp; AU Writer">Mobile App Projects</span></p>
+          <p class="lead">Informatics Engineering graduate of Universitas Kebangsaan Republik Indonesia (September 2026), Android Learning Path at Bangkit Academy Batch 2, former Intern Secretary at Lokpro Media, novel writer on Wattpad and AU writer on TikTok.</p>
+          <div class="actions">
+            <a class="btn" href="#projects">See my projects</a>
+            <a class="btn ghost" href="#contact">Contact me</a>
+          </div>
+        </div>
+        <div class="hex-float"><div class="hex-frame tilt"><img src="images/hero.jpg" alt="Saripah smiling, wearing glasses and a cream hijab"></div></div>
+      </div>
+    </section>
+
+    <div class="stats">
+      <ul class="wrap">
+        <li><strong data-count="11">11</strong><span>Projects</span></li>
+        <li><strong data-count="15">15</strong><span>Certificates</span></li>
+        <li><strong data-count="3">3</strong><span>Experiences</span></li>
+      </ul>
+    </div>
+
+    <section id="about">
+      <div class="wrap split about">
+        <img class="photo" src="images/about.jpg" alt="Portrait of Saripah">
+        <div>
+          <h2>About Me</h2>
+          <p>I am an Informatics Engineering graduate of Universitas Kebangsaan Republik Indonesia (September 2026) with a strong interest in software development, mobile applications, and information technology. Throughout my academic journey, I was involved in various projects, including web and mobile application development, which have strengthened my skills in programming, problem-solving, teamwork, and project management.</p>
+          <p>In addition, I have actively participated in technology-related activities, seminars, and workshops to expand my knowledge and stay updated with current industry trends. Through both academic and practical experiences, I am continuously developing my technical expertise and am eager to contribute to innovative projects in software engineering and application development.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="alt">
+      <div class="wrap split">
+        <div>
+          <h2>Education</h2>
+          <ol class="timeline">
+            <li><span class="date">2022 - 2026</span><h3>Universitas Kebangsaan Republik Indonesia</h3><p>Bachelor Program of Informatics Engineering, graduated September 2026</p></li>
+            <li><span class="date">2019 - 2022</span><h3>SMA Negeri 19 Garut</h3><p>Mathematics and Natural Sciences</p></li>
+          </ol>
+        </div>
+        <div class="duo">
+          <img class="photo" src="images/edu-project.jpg" alt="Object detection project running on a laptop screen" loading="lazy">
+          <img class="photo" src="images/edu-campus.jpg" alt="Group photo of students in red campus jackets" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <div class="jobs">
+          <article>
+            <span class="date">6 Sep 2024 - 31 Dec 2024</span>
+            <h3>Android Learning Path, Bangkit Academy Batch 2 (MSIB Batch 7)</h3>
+            <p>During my 4-month journey in Bangkit Batch 2, I gained hands-on experience in Android development, mastering Retrofit for API communication, RecyclerView for dynamic data, and alternative navigation approaches. I deepened my understanding of software architecture by utilizing Room Database for local storage and implementing best practices for responsive applications. Through practical projects and collaboration, I enhanced my technical skills and expanded my knowledge of the mobile app development lifecycle.</p>
+          </article>
+          <article>
+            <span class="date">1 Sep 2024 - 31 Dec 2024</span>
+            <h3>Intern Secretary, Lokpro Media</h3>
+            <p>Efficiently managed executive schedules and meeting agendas, organized and distributed essential company documents, and prepared detailed reports, presentations, and meeting minutes. Handled internal and external communications, including calls and emails, while ensuring smooth coordination between executives and the team to complete tasks on time.</p>
+          </article>
+          <article>
+            <span class="date">Jan 2024 - Dec 2024</span>
+            <h3>General Secretary, Himpunan Mahasiswa Informatika</h3>
+            <p>Managed meeting agendas, invitations, and minutes while assisting the chairman in planning and coordinating association activities. Prepared reports on developments, handled membership data updates and registrations, and managed official correspondence.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="alt">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <div class="skills">
+          <div><h3>Soft Skills</h3>
+            <ul class="chips"><li>Leadership</li><li>Public Speaking</li><li>Teamwork</li><li>Critical Thinking</li><li>Time Management</li><li>Creative and Adaptive</li></ul></div>
+          <div><h3>Programming (Mobile &amp; Web)</h3>
+            <ul class="chips"><li>Kotlin</li><li>PHP</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul></div>
+          <div><h3>Backend &amp; Database</h3>
+            <ul class="chips"><li>REST API</li><li>PostgreSQL</li><li>Supabase</li></ul></div>
+          <div><h3>Microsoft Office</h3>
+            <ul class="chips"><li>Word</li><li>Excel</li><li>PowerPoint</li></ul></div>
+          <div><h3>Writing</h3>
+            <ul class="chips"><li>Novels on Wattpad</li><li>AU on TikTok</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>My Projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="mobile" aria-pressed="false">Mobile</button>
+          <button type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" data-filter="writing" aria-pressed="false">Writing</button>
+        </div>
+        <article class="feature" data-category="mobile">
+          <button type="button" class="phone zoom tilt" data-group="images/tomato-1.jpg,images/tomato-2.jpg,images/tomato-3.jpg,images/tomato-4.jpg,images/tomato-5.jpg,images/tomato-6.jpg,images/tomato-7.jpg" data-captions="Welcome|Home|Choose a leaf|Analyze|Location|Result|History" data-index="0" data-caption="Tomato disease detection" aria-label="Enlarge app screenshot">
+            <img src="images/tomato-1.jpg" alt="Tomato disease detection app: Welcome screen" width="540" height="1200">
+          </button>
+          <div class="feature-body">
+            <p class="badge">Featured project</p>
+            <h3>Tomato Plant Disease Detection Based On Image Classification Using CNN Model With API Integration</h3>
+            <p>A mobile app that detects tomato plant diseases from leaf images using a CNN image classification model connected through an API.</p>
+            <ul class="tags"><li>Mobile</li><li>CNN</li><li>Image Classification</li><li>API Integration</li></ul>
+            <ol class="steps" aria-label="App screens">
+              <li><button type="button" class="step" data-src="images/tomato-1.jpg" data-text="The opening screen explains that the app detects diseases on horticultural plants such as tomatoes from leaf images." aria-pressed="true">Welcome</button></li>
+              <li><button type="button" class="step" data-src="images/tomato-2.jpg" data-text="Start a tomato scan from the home screen and read plant care tips." aria-pressed="false">Home</button></li>
+              <li><button type="button" class="step" data-src="images/tomato-3.jpg" data-text="Take a photo with the camera or pick one from the gallery." aria-pressed="false">Choose a leaf</button></li>
+              <li><button type="button" class="step" data-src="images/tomato-4.jpg" data-text="The model processes the leaf image, and the analysis can be cancelled." aria-pressed="false">Analyze</button></li>
+              <li><button type="button" class="step" data-src="images/tomato-5.jpg" data-text="On the result screen, the app asks for permission to access the device location." aria-pressed="false">Location</button></li>
+              <li><button type="button" class="step" data-src="images/tomato-6.jpg" data-text="The detected disease is shown with its confidence score, symptoms and treatment advice." aria-pressed="false">Result</button></li>
+              <li><button type="button" class="step" data-src="images/tomato-7.jpg" data-text="Past detections are listed with filter and sort options." aria-pressed="false">History</button></li>
+            </ol>
+            <p class="step-text" aria-live="off">The opening screen explains that the app detects diseases on horticultural plants such as tomatoes from leaf images.</p>
+            <button type="button" class="btn ghost play" aria-pressed="false">Pause slideshow</button>
+          </div>
+        </article>
+        <div class="grid">
+        <article class="card" data-category="mobile">
+          <button class="shot zoom" type="button" data-group="images/p-plant-1.jpg,images/p-plant-2.jpg" data-caption="Plant&#x27;s Scan" aria-label="View screenshots: Plant&#x27;s Scan">
+            <img src="images/p-plant-1.jpg" alt="Screenshot of Plant&#x27;s Scan" loading="lazy"><span class="count">2 photos</span>
+          </button>
+          <div class="card-body">
+            <h3>Plant&#x27;s Scan</h3>
+            <p>Capstone project. Pick or capture a leaf photo, then read the analysis result and a suggested solution.</p>
+            <ul class="tags"><li>Android</li><li>Capstone</li></ul>
+          </div>
+        </article>
+        <article class="card" data-category="mobile">
+          <button class="shot zoom" type="button" data-group="images/p-story-1.jpg,images/p-story-2.jpg" data-caption="Story App" aria-label="View screenshots: Story App">
+            <img src="images/p-story-1.jpg" alt="Screenshot of Story App" loading="lazy"><span class="count">2 photos</span>
+          </button>
+          <div class="card-body">
+            <h3>Story App</h3>
+            <p>Sign up, log in, upload photo stories and see them on a map. Includes unit testing.</p>
+            <ul class="tags"><li>Android</li><li>Maps</li><li>Unit Testing</li></ul>
+          </div>
+        </article>
+        <article class="card" data-category="mobile">
+          <button class="shot zoom" type="button" data-group="images/p-cancer.jpg" data-caption="Cancer Detection" aria-label="View screenshots: Cancer Detection">
+            <img src="images/p-cancer.jpg" alt="Screenshot of Cancer Detection" loading="lazy">
+          </button>
+          <div class="card-body">
+            <h3>Cancer Detection</h3>
+            <p>Select a skin image and analyze it with a machine learning model.</p>
+            <ul class="tags"><li>Android</li><li>Machine Learning</li></ul>
+          </div>
+        </article>
+        <article class="card" data-category="mobile">
+          <button class="shot zoom" type="button" data-group="images/p-event.jpg" data-caption="Dicoding Event App" aria-label="View screenshots: Dicoding Event App">
+            <img src="images/p-event.jpg" alt="Screenshot of Dicoding Event App" loading="lazy">
+          </button>
+          <div class="card-body">
+            <h3>Dicoding Event App</h3>
+            <p>API integration with local database management, including favorites and a settings screen.</p>
+            <ul class="tags"><li>Android</li><li>API</li><li>Room</li></ul>
+          </div>
+        </article>
+        <article class="card" data-category="mobile">
+          <button class="shot zoom" type="button" data-group="images/p-room.jpg" data-caption="News List with Room" aria-label="View screenshots: News List with Room">
+            <img src="images/p-room.jpg" alt="Screenshot of News List with Room" loading="lazy">
+          </button>
+          <div class="card-body">
+            <h3>News List with Room</h3>
+            <p>Local database management with a news list and article detail screen.</p>
+            <ul class="tags"><li>Android</li><li>Room</li></ul>
+          </div>
+        </article>
+        <article class="card" data-category="web">
+          <button class="shot zoom" type="button" data-group="images/p-cashier-1.jpg,images/p-cashier-2.jpg" data-caption="Web Cashier" aria-label="View screenshots: Web Cashier">
+            <img src="images/p-cashier-1.jpg" alt="Screenshot of Web Cashier" loading="lazy"><span class="count">2 photos</span>
+          </button>
+          <div class="card-body">
+            <h3>Web Cashier</h3>
+            <p>Sign-in page, cashier transactions, item list and a form to add new items.</p>
+            <ul class="tags"><li>Web</li></ul>
+          </div>
+        </article>
+        <article class="card" data-category="web">
+          <button class="shot zoom" type="button" data-group="images/p-campus-1.jpg,images/p-campus-2.jpg" data-caption="Web Campus" aria-label="View screenshots: Web Campus">
+            <img src="images/p-campus-1.jpg" alt="Screenshot of Web Campus" loading="lazy"><span class="count">2 photos</span>
+          </button>
+          <div class="card-body">
+            <h3>Web Campus</h3>
+            <p>Campus website with a home page, organization structure, facts and figures, and semester study plan.</p>
+            <ul class="tags"><li>Web</li></ul>
+          </div>
+        </article>
+        <article class="card" data-category="web">
+          <button class="shot zoom" type="button" data-group="images/p-biodata.jpg" data-caption="Web Biodata" aria-label="View screenshots: Web Biodata">
+            <img src="images/p-biodata.jpg" alt="Screenshot of Web Biodata" loading="lazy">
+          </button>
+          <div class="card-body">
+            <h3>Web Biodata</h3>
+            <p>Personal biodata site with portfolio, education, class schedule and activities.</p>
+            <ul class="tags"><li>Web</li></ul>
+          </div>
+        </article>
+        <article class="card" data-category="writing">
+          <button class="shot zoom" type="button" data-group="images/p-wattpad.jpg" data-caption="Novels on Wattpad" aria-label="View screenshots: Novels on Wattpad">
+            <img src="images/p-wattpad.jpg" alt="Screenshot of Novels on Wattpad" loading="lazy">
+          </button>
+          <div class="card-body">
+            <h3>Novels on Wattpad</h3>
+            <p>Original stories written and published on Wattpad.</p>
+            <ul class="tags"><li>Novel</li><li>Wattpad</li></ul>
+          </div>
+        </article>
+        <article class="card" data-category="writing">
+          <button class="shot zoom" type="button" data-group="images/p-au.jpg" data-caption="AU Stories on TikTok" aria-label="View screenshots: AU Stories on TikTok">
+            <img src="images/p-au.jpg" alt="Screenshot of AU Stories on TikTok" loading="lazy">
+          </button>
+          <div class="card-body">
+            <h3>AU Stories on TikTok</h3>
+            <p>Alternate universe stories told through chat-style scenes on TikTok.</p>
+            <ul class="tags"><li>AU</li><li>TikTok</li></ul>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificates" class="alt">
+      <div class="wrap">
+        <h2>Certificates</h2>
+        <div class="certs">
+        <button class="cert zoom" type="button" data-group="images/cert-01.jpg,images/cert-02.jpg,images/cert-03.jpg,images/cert-04.jpg,images/cert-05.jpg,images/cert-06.jpg,images/cert-07.jpg,images/cert-08.jpg,images/cert-09.jpg,images/cert-10.jpg,images/cert-11.jpg,images/cert-12.jpg,images/cert-13.jpg,images/cert-14.jpg,images/cert-15.jpg" data-captions="Bangkit Academy: Mobile Development|Dicoding: Belajar Pengembangan Aplikasi Android Intermediate|Dicoding: Belajar Penerapan Machine Learning untuk Android|Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda|Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional|Coursera (Google): The Bits and Bytes of Computer Networking|Dicoding: Belajar Fundamental Aplikasi Android|Lokpro Media: Program Magang, Staff Secretary|Moderator IT Learn 2024|Dicoding: Belajar Dasar AI|Dicoding: Memulai Pemrograman dengan Kotlin|Dicoding: Belajar Dasar Git dengan GitHub|Dicoding: Pengenalan ke Logika Pemrograman|Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software|Dicoding: Belajar Dasar Manajemen Proyek" data-index="0" data-caption="Certificate" aria-label="View certificate: Bangkit Academy: Mobile Development"><img src="images/cert-01.jpg" alt="Bangkit Academy: Mobile Development" loading="lazy"><span>Bangkit Academy: Mobile Development</span></button>
+        <button class="cert zoom" type="button" data-group="images/cert-01.jpg,images/cert-02.jpg,images/cert-03.jpg,images/cert-04.jpg,images/cert-05.jpg,images/cert-06.jpg,images/cert-07.jpg,images/cert-08.jpg,images/cert-09.jpg,images/cert-10.jpg,images/cert-11.jpg,images/cert-12.jpg,images/cert-13.jpg,images/cert-14.jpg,images/cert-15.jpg" data-captions="Bangkit Academy: Mobile Development|Dicoding: Belajar Pengembangan Aplikasi Android Intermediate|Dicoding: Belajar Penerapan Machine Learning untuk Android|Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda|Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional|Coursera (Google): The Bits and Bytes of Computer Networking|Dicoding: Belajar Fundamental Aplikasi Android|Lokpro Media: Program Magang, Staff Secretary|Moderator IT Learn 2024|Dicoding: Belajar Dasar AI|Dicoding: Memulai Pemrograman dengan Kotlin|Dicoding: Belajar Dasar Git dengan GitHub|Dicoding: Pengenalan ke Logika Pemrograman|Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software|Dicoding: Belajar Dasar Manajemen Proyek" data-index="1" data-caption="Certificate" aria-label="View certificate: Dicoding: Belajar Pengembangan Aplikasi Android Intermediate"><img src="images/cert-02.jpg" alt="Dicoding: Belajar Pengembangan Aplikasi Android Intermediate" loading="lazy"><span>Dicoding: Belajar Pengembangan Aplikasi Android Intermediate</span></button>
+        <button class="cert zoom" type="button" data-group="images/cert-01.jpg,images/cert-02.jpg,images/cert-03.jpg,images/cert-04.jpg,images/cert-05.jpg,images/cert-06.jpg,images/cert-07.jpg,images/cert-08.jpg,images/cert-09.jpg,images/cert-10.jpg,images/cert-11.jpg,images/cert-12.jpg,images/cert-13.jpg,images/cert-14.jpg,images/cert-15.jpg" data-captions="Bangkit Academy: Mobile Development|Dicoding: Belajar Pengembangan Aplikasi Android Intermediate|Dicoding: Belajar Penerapan Machine Learning untuk Android|Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda|Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional|Coursera (Google): The Bits and Bytes of Computer Networking|Dicoding: Belajar Fundamental Aplikasi Android|Lokpro Media: Program Magang, Staff Secretary|Moderator IT Learn 2024|Dicoding: Belajar Dasar AI|Dicoding: Memulai Pemrograman dengan Kotlin|Dicoding: Belajar Dasar Git dengan GitHub|Dicoding: Pengenalan ke Logika Pemrograman|Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software|Dicoding: Belajar Dasar Manajemen Proyek" data-index="2" data-caption="Certificate" aria-label="View certificate: Dicoding: Belajar Penerapan Machine Learning untuk Android"><img src="images/cert-03.jpg" alt="Dicoding: Belajar Penerapan Machine Learning untuk Android" loading="lazy"><span>Dicoding: Belajar Penerapan Machine Learning untuk Android</span></button>
+        <button class="cert zoom" type="button" data-group="images/cert-01.jpg,images/cert-02.jpg,images/cert-03.jpg,images/cert-04.jpg,images/cert-05.jpg,images/cert-06.jpg,images/cert-07.jpg,images/cert-08.jpg,images/cert-09.jpg,images/cert-10.jpg,images/cert-11.jpg,images/cert-12.jpg,images/cert-13.jpg,images/cert-14.jpg,images/cert-15.jpg" data-captions="Bangkit Academy: Mobile Development|Dicoding: Belajar Pengembangan Aplikasi Android Intermediate|Dicoding: Belajar Penerapan Machine Learning untuk Android|Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda|Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional|Coursera (Google): The Bits and Bytes of Computer Networking|Dicoding: Belajar Fundamental Aplikasi Android|Lokpro Media: Program Magang, Staff Secretary|Moderator IT Learn 2024|Dicoding: Belajar Dasar AI|Dicoding: Memulai Pemrograman dengan Kotlin|Dicoding: Belajar Dasar Git dengan GitHub|Dicoding: Pengenalan ke Logika Pemrograman|Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software|Dicoding: Belajar Dasar Manajemen Proyek" data-index="3" data-caption="Certificate" aria-label="View certificate: Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda"><img src="images/cert-04.jpg" alt="Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda" loading="lazy"><span>Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda</span></button>
+        <button class="cert zoom" type="button" data-group="images/cert-01.jpg,images/cert-02.jpg,images/cert-03.jpg,images/cert-04.jpg,images/cert-05.jpg,images/cert-06.jpg,images/cert-07.jpg,images/cert-08.jpg,images/cert-09.jpg,images/cert-10.jpg,images/cert-11.jpg,images/cert-12.jpg,images/cert-13.jpg,images/cert-14.jpg,images/cert-15.jpg" data-captions="Bangkit Academy: Mobile Development|Dicoding: Belajar Pengembangan Aplikasi Android Intermediate|Dicoding: Belajar Penerapan Machine Learning untuk Android|Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda|Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional|Coursera (Google): The Bits and Bytes of Computer Networking|Dicoding: Belajar Fundamental Aplikasi Android|Lokpro Media: Program Magang, Staff Secretary|Moderator IT Learn 2024|Dicoding: Belajar Dasar AI|Dicoding: Memulai Pemrograman dengan Kotlin|Dicoding: Belajar Dasar Git dengan GitHub|Dicoding: Pengenalan ke Logika Pemrograman|Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software|Dicoding: Belajar Dasar Manajemen Proyek" data-index="4" data-caption="Certificate" aria-label="View certificate: Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional"><img src="images/cert-05.jpg" alt="Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional" loading="lazy"><span>Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional</span></button>
+        <button class="cert zoom" type="button" data-group="images/cert-01.jpg,images/cert-02.jpg,images/cert-03.jpg,images/cert-04.jpg,images/cert-05.jpg,images/cert-06.jpg,images/cert-07.jpg,images/cert-08.jpg,images/cert-09.jpg,images/cert-10.jpg,images/cert-11.jpg,images/cert-12.jpg,images/cert-13.jpg,images/cert-14.jpg,images/cert-15.jpg" data-captions="Bangkit Academy: Mobile Development|Dicoding: Belajar Pengembangan Aplikasi Android Intermediate|Dicoding: Belajar Penerapan Machine Learning untuk Android|Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda|Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional|Coursera (Google): The Bits and Bytes of Computer Networking|Dicoding: Belajar Fundamental Aplikasi Android|Lokpro Media: Program Magang, Staff Secretary|Moderator IT Learn 2024|Dicoding: Belajar Dasar AI|Dicoding: Memulai Pemrograman dengan Kotlin|Dicoding: Belajar Dasar Git dengan GitHub|Dicoding: Pengenalan ke Logika Pemrograman|Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software|Dicoding: Belajar Dasar Manajemen Proyek" data-index="5" data-caption="Certificate" aria-label="View certificate: Coursera (Google): The Bits and Bytes of Computer Networking"><img src="images/cert-06.jpg" alt="Coursera (Google): The Bits and Bytes of Computer Networking" loading="lazy"><span>Coursera (Google): The Bits and Bytes of Computer Networking</span></button>
+        <button class="cert zoom extra" type="button" data-group="images/cert-01.jpg,images/cert-02.jpg,images/cert-03.jpg,images/cert-04.jpg,images/cert-05.jpg,images/cert-06.jpg,images/cert-07.jpg,images/cert-08.jpg,images/cert-09.jpg,images/cert-10.jpg,images/cert-11.jpg,images/cert-12.jpg,images/cert-13.jpg,images/cert-14.jpg,images/cert-15.jpg" data-captions="Bangkit Academy: Mobile Development|Dicoding: Belajar Pengembangan Aplikasi Android Intermediate|Dicoding: Belajar Penerapan Machine Learning untuk Android|Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda|Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional|Coursera (Google): The Bits and Bytes of Computer Networking|Dicoding: Belajar Fundamental Aplikasi Android|Lokpro Media: Program Magang, Staff Secretary|Moderator IT Learn 2024|Dicoding: Belajar Dasar AI|Dicoding: Memulai Pemrograman dengan Kotlin|Dicoding: Belajar Dasar Git dengan GitHub|Dicoding: Pengenalan ke Logika Pemrograman|Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software|Dicoding: Belajar Dasar Manajemen Proyek" data-index="6" data-caption="Certificate" aria-label="View certificate: Dicoding: Belajar Fundamental Aplikasi Android"><img src="images/cert-07.jpg" alt="Dicoding: Belajar Fundamental Aplikasi Android" loading="lazy"><span>Dicoding: Belajar Fundamental Aplikasi Android</span></button>
+        <button class="cert zoom extra" type="button" data-group="images/cert-01.jpg,images/cert-02.jpg,images/cert-03.jpg,images/cert-04.jpg,images/cert-05.jpg,images/cert-06.jpg,images/cert-07.jpg,images/cert-08.jpg,images/cert-09.jpg,images/cert-10.jpg,images/cert-11.jpg,images/cert-12.jpg,images/cert-13.jpg,images/cert-14.jpg,images/cert-15.jpg" data-captions="Bangkit Academy: Mobile Development|Dicoding: Belajar Pengembangan Aplikasi Android Intermediate|Dicoding: Belajar Penerapan Machine Learning untuk Android|Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda|Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional|Coursera (Google): The Bits and Bytes of Computer Networking|Dicoding: Belajar Fundamental Aplikasi Android|Lokpro Media: Program Magang, Staff Secretary|Moderator IT Learn 2024|Dicoding: Belajar Dasar AI|Dicoding: Memulai Pemrograman dengan Kotlin|Dicoding: Belajar Dasar Git dengan GitHub|Dicoding: Pengenalan ke Logika Pemrograman|Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software|Dicoding: Belajar Dasar Manajemen Proyek" data-index="7" data-caption="Certificate" aria-label="View certificate: Lokpro Media: Program Magang, Staff Secretary"><img src="images/cert-08.jpg" alt="Lokpro Media: Program Magang, Staff Secretary" loading="lazy"><span>Lokpro Media: Program Magang, Staff Secretary</span></button>
+        <button class="cert zoom extra" type="button" data-group="images/cert-01.jpg,images/cert-02.jpg,images/cert-03.jpg,images/cert-04.jpg,images/cert-05.jpg,images/cert-06.jpg,images/cert-07.jpg,images/cert-08.jpg,images/cert-09.jpg,images/cert-10.jpg,images/cert-11.jpg,images/cert-12.jpg,images/cert-13.jpg,images/cert-14.jpg,images/cert-15.jpg" data-captions="Bangkit Academy: Mobile Development|Dicoding: Belajar Pengembangan Aplikasi Android Intermediate|Dicoding: Belajar Penerapan Machine Learning untuk Android|Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda|Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional|Coursera (Google): The Bits and Bytes of Computer Networking|Dicoding: Belajar Fundamental Aplikasi Android|Lokpro Media: Program Magang, Staff Secretary|Moderator IT Learn 2024|Dicoding: Belajar Dasar AI|Dicoding: Memulai Pemrograman dengan Kotlin|Dicoding: Belajar Dasar Git dengan GitHub|Dicoding: Pengenalan ke Logika Pemrograman|Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software|Dicoding: Belajar Dasar Manajemen Proyek" data-index="8" data-caption="Certificate" aria-label="View certificate: Moderator IT Learn 2024"><img src="images/cert-09.jpg" alt="Moderator IT Learn 2024" loading="lazy"><span>Moderator IT Learn 2024</span></button>
+        <button class="cert zoom extra" type="button" data-group="images/cert-01.jpg,images/cert-02.jpg,images/cert-03.jpg,images/cert-04.jpg,images/cert-05.jpg,images/cert-06.jpg,images/cert-07.jpg,images/cert-08.jpg,images/cert-09.jpg,images/cert-10.jpg,images/cert-11.jpg,images/cert-12.jpg,images/cert-13.jpg,images/cert-14.jpg,images/cert-15.jpg" data-captions="Bangkit Academy: Mobile Development|Dicoding: Belajar Pengembangan Aplikasi Android Intermediate|Dicoding: Belajar Penerapan Machine Learning untuk Android|Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda|Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional|Coursera (Google): The Bits and Bytes of Computer Networking|Dicoding: Belajar Fundamental Aplikasi Android|Lokpro Media: Program Magang, Staff Secretary|Moderator IT Learn 2024|Dicoding: Belajar Dasar AI|Dicoding: Memulai Pemrograman dengan Kotlin|Dicoding: Belajar Dasar Git dengan GitHub|Dicoding: Pengenalan ke Logika Pemrograman|Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software|Dicoding: Belajar Dasar Manajemen Proyek" data-index="9" data-caption="Certificate" aria-label="View certificate: Dicoding: Belajar Dasar AI"><img src="images/cert-10.jpg" alt="Dicoding: Belajar Dasar AI" loading="lazy"><span>Dicoding: Belajar Dasar AI</span></button>
+        <button class="cert zoom extra" type="button" data-group="images/cert-01.jpg,images/cert-02.jpg,images/cert-03.jpg,images/cert-04.jpg,images/cert-05.jpg,images/cert-06.jpg,images/cert-07.jpg,images/cert-08.jpg,images/cert-09.jpg,images/cert-10.jpg,images/cert-11.jpg,images/cert-12.jpg,images/cert-13.jpg,images/cert-14.jpg,images/cert-15.jpg" data-captions="Bangkit Academy: Mobile Development|Dicoding: Belajar Pengembangan Aplikasi Android Intermediate|Dicoding: Belajar Penerapan Machine Learning untuk Android|Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda|Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional|Coursera (Google): The Bits and Bytes of Computer Networking|Dicoding: Belajar Fundamental Aplikasi Android|Lokpro Media: Program Magang, Staff Secretary|Moderator IT Learn 2024|Dicoding: Belajar Dasar AI|Dicoding: Memulai Pemrograman dengan Kotlin|Dicoding: Belajar Dasar Git dengan GitHub|Dicoding: Pengenalan ke Logika Pemrograman|Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software|Dicoding: Belajar Dasar Manajemen Proyek" data-index="10" data-caption="Certificate" aria-label="View certificate: Dicoding: Memulai Pemrograman dengan Kotlin"><img src="images/cert-11.jpg" alt="Dicoding: Memulai Pemrograman dengan Kotlin" loading="lazy"><span>Dicoding: Memulai Pemrograman dengan Kotlin</span></button>
+        <button class="cert zoom extra" type="button" data-group="images/cert-01.jpg,images/cert-02.jpg,images/cert-03.jpg,images/cert-04.jpg,images/cert-05.jpg,images/cert-06.jpg,images/cert-07.jpg,images/cert-08.jpg,images/cert-09.jpg,images/cert-10.jpg,images/cert-11.jpg,images/cert-12.jpg,images/cert-13.jpg,images/cert-14.jpg,images/cert-15.jpg" data-captions="Bangkit Academy: Mobile Development|Dicoding: Belajar Pengembangan Aplikasi Android Intermediate|Dicoding: Belajar Penerapan Machine Learning untuk Android|Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda|Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional|Coursera (Google): The Bits and Bytes of Computer Networking|Dicoding: Belajar Fundamental Aplikasi Android|Lokpro Media: Program Magang, Staff Secretary|Moderator IT Learn 2024|Dicoding: Belajar Dasar AI|Dicoding: Memulai Pemrograman dengan Kotlin|Dicoding: Belajar Dasar Git dengan GitHub|Dicoding: Pengenalan ke Logika Pemrograman|Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software|Dicoding: Belajar Dasar Manajemen Proyek" data-index="11" data-caption="Certificate" aria-label="View certificate: Dicoding: Belajar Dasar Git dengan GitHub"><img src="images/cert-12.jpg" alt="Dicoding: Belajar Dasar Git dengan GitHub" loading="lazy"><span>Dicoding: Belajar Dasar Git dengan GitHub</span></button>
+        <button class="cert zoom extra" type="button" data-group="images/cert-01.jpg,images/cert-02.jpg,images/cert-03.jpg,images/cert-04.jpg,images/cert-05.jpg,images/cert-06.jpg,images/cert-07.jpg,images/cert-08.jpg,images/cert-09.jpg,images/cert-10.jpg,images/cert-11.jpg,images/cert-12.jpg,images/cert-13.jpg,images/cert-14.jpg,images/cert-15.jpg" data-captions="Bangkit Academy: Mobile Development|Dicoding: Belajar Pengembangan Aplikasi Android Intermediate|Dicoding: Belajar Penerapan Machine Learning untuk Android|Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda|Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional|Coursera (Google): The Bits and Bytes of Computer Networking|Dicoding: Belajar Fundamental Aplikasi Android|Lokpro Media: Program Magang, Staff Secretary|Moderator IT Learn 2024|Dicoding: Belajar Dasar AI|Dicoding: Memulai Pemrograman dengan Kotlin|Dicoding: Belajar Dasar Git dengan GitHub|Dicoding: Pengenalan ke Logika Pemrograman|Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software|Dicoding: Belajar Dasar Manajemen Proyek" data-index="12" data-caption="Certificate" aria-label="View certificate: Dicoding: Pengenalan ke Logika Pemrograman"><img src="images/cert-13.jpg" alt="Dicoding: Pengenalan ke Logika Pemrograman" loading="lazy"><span>Dicoding: Pengenalan ke Logika Pemrograman</span></button>
+        <button class="cert zoom extra" type="button" data-group="images/cert-01.jpg,images/cert-02.jpg,images/cert-03.jpg,images/cert-04.jpg,images/cert-05.jpg,images/cert-06.jpg,images/cert-07.jpg,images/cert-08.jpg,images/cert-09.jpg,images/cert-10.jpg,images/cert-11.jpg,images/cert-12.jpg,images/cert-13.jpg,images/cert-14.jpg,images/cert-15.jpg" data-captions="Bangkit Academy: Mobile Development|Dicoding: Belajar Pengembangan Aplikasi Android Intermediate|Dicoding: Belajar Penerapan Machine Learning untuk Android|Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda|Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional|Coursera (Google): The Bits and Bytes of Computer Networking|Dicoding: Belajar Fundamental Aplikasi Android|Lokpro Media: Program Magang, Staff Secretary|Moderator IT Learn 2024|Dicoding: Belajar Dasar AI|Dicoding: Memulai Pemrograman dengan Kotlin|Dicoding: Belajar Dasar Git dengan GitHub|Dicoding: Pengenalan ke Logika Pemrograman|Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software|Dicoding: Belajar Dasar Manajemen Proyek" data-index="13" data-caption="Certificate" aria-label="View certificate: Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software"><img src="images/cert-14.jpg" alt="Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software" loading="lazy"><span>Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software</span></button>
+        <button class="cert zoom extra" type="button" data-group="images/cert-01.jpg,images/cert-02.jpg,images/cert-03.jpg,images/cert-04.jpg,images/cert-05.jpg,images/cert-06.jpg,images/cert-07.jpg,images/cert-08.jpg,images/cert-09.jpg,images/cert-10.jpg,images/cert-11.jpg,images/cert-12.jpg,images/cert-13.jpg,images/cert-14.jpg,images/cert-15.jpg" data-captions="Bangkit Academy: Mobile Development|Dicoding: Belajar Pengembangan Aplikasi Android Intermediate|Dicoding: Belajar Penerapan Machine Learning untuk Android|Praktik Kerja Lapangan: UPTD Tahura Ir. H. Djuanda|Finalis Lomba Menulis Kisah Pribadi Tingkat Nasional|Coursera (Google): The Bits and Bytes of Computer Networking|Dicoding: Belajar Fundamental Aplikasi Android|Lokpro Media: Program Magang, Staff Secretary|Moderator IT Learn 2024|Dicoding: Belajar Dasar AI|Dicoding: Memulai Pemrograman dengan Kotlin|Dicoding: Belajar Dasar Git dengan GitHub|Dicoding: Pengenalan ke Logika Pemrograman|Dicoding: Memulai Dasar Pemrograman untuk Menjadi Pengembang Software|Dicoding: Belajar Dasar Manajemen Proyek" data-index="14" data-caption="Certificate" aria-label="View certificate: Dicoding: Belajar Dasar Manajemen Proyek"><img src="images/cert-15.jpg" alt="Dicoding: Belajar Dasar Manajemen Proyek" loading="lazy"><span>Dicoding: Belajar Dasar Manajemen Proyek</span></button>
+        </div>
+        <button class="btn ghost more" type="button" aria-expanded="false">Show all 15 certificates</button>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap split">
+        <div>
+          <h2>Contact Me</h2>
+          <ul class="contacts">
+            <li><span>Phone / WhatsApp</span><a href="https://wa.me/6283199403188" target="_blank" rel="noopener">+62 831-9940-3188</a><button type="button" class="copy" data-copy="+6283199403188">Copy</button></li>
+            <li><span>Email</span><a href="mailto:saripahsa724@gmail.com">saripahsa724@gmail.com</a><button type="button" class="copy" data-copy="saripahsa724@gmail.com">Copy</button></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/saripah-saa" target="_blank" rel="noopener">linkedin.com/in/saripah-saa</a></li>
+          </ul>
+        </div>
+        <div class="stack">
+          <img class="photo" src="images/contact.jpg" alt="Saripah and friends at a 2024 festival event" loading="lazy">
+          <img class="photo small" src="images/contact-campus.jpg" alt="Saripah and friends in campus jackets in front of a campus building" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="thanks alt">
+      <div class="wrap split">
+        <img class="photo" src="images/speaking.jpg" alt="Saripah speaking with a microphone at a software development seminar" loading="lazy">
+        <p>Thank<br>You</p>
+      </div>
+    </section>
+  </main>
+
+  <a class="to-top" href="#home" hidden>Top</a>
+
+  <footer><div class="wrap">&copy; <span id="year">2026</span> Saripah</div></footer>
+
+  <dialog class="lightbox" aria-label="Image viewer">
+    <figure><img src="images/hero.jpg" alt=""><figcaption></figcaption></figure>
+    <div class="lb-controls">
+      <button type="button" class="prev">Previous</button>
+      <button type="button" class="close">Close</button>
+      <button type="button" class="next">Next</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
